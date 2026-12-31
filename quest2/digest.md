@@ -1,12 +1,12 @@
-# Tech trends digest, 2026-12-30
+# Tech trends digest, 2026-12-31
 
-- **Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture**: Meta's chief AI officer painted a different picture from the company's positive AI story [Source](https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/)
-  - Post idea: Highlight how internal insights can challenge public narratives in a tech brand's AI journey
-- **XPeng CEO says humanoid robots could become more profitable than its cars**: XPeng's CEO claims humanoid robots could out-earn its cars [Source](https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/)
-  - Post idea: Showcase your brand's robotics innovation and the potential for new revenue streams
-- **SpaceX made Future Ventures' investors a lot of money. Now they want more.**: SpaceX's success has made investors wealthy and they now seek additional gains [Source](https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/)
-  - Post idea: Discuss how cutting‑edge ventures create value for stakeholders in your brand's content
-- **A NASA Climate Change Program Is Thriving Under Trump. It’ll Also Help With Spying**: NASA's climate program flourishes under Trump and also aids intelligence gathering [Source](https://www.wired.com/story/nasa-climate-change-program-thriving-under-trump-help-with-spying/)
-  - Post idea: Create a thought‑leadership piece on tech's role in climate and security
-- **iFixit’s Workbench Is a Repair Shop on Your Phone**: iFixit's Workbench turns a phone into a mobile repair shop [Source](https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/)
-  - Post idea: Promote your brand's repair services or DIY kits with a mobile-friendly angle
+- **The worst hacks, breaches, and cyberattacks of 2026**: Highlights the most severe cyberattacks, breaches, and hacks that occurred in 2026. [Source](https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/)
+  - Post idea: Launch a cybersecurity awareness campaign featuring infographics of the top 5 attacks, encouraging users to adopt stronger security practices.
+- **Geothermal promises to start reshaping the grid in 2027**: Geothermal energy is expected to begin reshaping the electrical grid in 2027. [Source](https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/)
+  - Post idea: Produce a content series highlighting geothermal tech innovations, partnering with sustainability influencers to promote green energy solutions.
+- **Trump signs ban on prediction market gambling involving war and death**: Trump signs a ban on prediction market gambling that involves war and death. [Source](https://www.theverge.com/news/1063637/death-bets-prediction-market-law)
+  - Post idea: Create a short video explaining what prediction markets are, the new ban, and how your brand stays compliant with ethical gambling regulations.
+- **Google’s Gemini AI code breach is being investigated by the FBI**: The FBI investigates a code breach in Google's Gemini AI. [Source](https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi)
+  - Post idea: Share a behind-the-scenes look at AI safety protocols, showcasing your commitment to secure AI development.
+- **Customers paid the price for smart gadget companies’ growing pains in 2026**: Customers faced costs due to smart gadget companies' growing pains in 2026. [Source](https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/)
+  - Post idea: Feature customer testimonials that highlight how your product addresses common pitfalls, reassuring users of reliability.
