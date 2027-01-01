@@ -1,12 +1,12 @@
-# Tech trends digest, 2026-12-31
+# Tech trends digest, 2027-01-01
 
-- **The worst hacks, breaches, and cyberattacks of 2026**: Highlights the most severe cyberattacks, breaches, and hacks that occurred in 2026. [Source](https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/)
-  - Post idea: Launch a cybersecurity awareness campaign featuring infographics of the top 5 attacks, encouraging users to adopt stronger security practices.
-- **Geothermal promises to start reshaping the grid in 2027**: Geothermal energy is expected to begin reshaping the electrical grid in 2027. [Source](https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/)
-  - Post idea: Produce a content series highlighting geothermal tech innovations, partnering with sustainability influencers to promote green energy solutions.
-- **Trump signs ban on prediction market gambling involving war and death**: Trump signs a ban on prediction market gambling that involves war and death. [Source](https://www.theverge.com/news/1063637/death-bets-prediction-market-law)
-  - Post idea: Create a short video explaining what prediction markets are, the new ban, and how your brand stays compliant with ethical gambling regulations.
-- **Google’s Gemini AI code breach is being investigated by the FBI**: The FBI investigates a code breach in Google's Gemini AI. [Source](https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi)
-  - Post idea: Share a behind-the-scenes look at AI safety protocols, showcasing your commitment to secure AI development.
-- **Customers paid the price for smart gadget companies’ growing pains in 2026**: Customers faced costs due to smart gadget companies' growing pains in 2026. [Source](https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/)
-  - Post idea: Feature customer testimonials that highlight how your product addresses common pitfalls, reassuring users of reliability.
+- **AI is coming up with math that even experts find strange**: AI is producing mathematical proofs that perplex experts [Source](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/)
+  - Post idea: Feature a viral infographic series highlighting the strangest AI‑derived equations
+- **The AI graveyard: a running list of projects and startups that didn't make it**: A catalog tracks AI projects and startups that failed [Source](https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/)
+  - Post idea: Launch a podcast interviewing founders from the AI graveyard to share lessons learned
+- **FCC grants second approval for an orbital AI data center**: The FCC approves a second orbital AI data center [Source](https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/)
+  - Post idea: Produce a video explaining the implications of space‑based AI infrastructure for edge computing
+- **Are Googlebooks powerful enough to replace your daily laptop?**: Googlebooks may replace daily laptops [Source](https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop/)
+  - Post idea: Develop a comparison guide for tech users evaluating cloud versus local computing
+- **5 free diagnostic apps any PC owner can use**: 5 free diagnostic apps help PC owners [Source](https://www.engadget.com/2356541/free-diagnostic-apps-pc-owners-can-use/)
+  - Post idea: Create a user‑generated review platform for diagnostic tools, incentivizing community contributions
